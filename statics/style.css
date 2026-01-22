@@ -1,0 +1,40 @@
+body {
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+
+textarea {
+    background-color: #020617;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+textarea::placeholder {
+    color: #64748b;
+}
+
+.card {
+    background-color: #020617;
+    border: 1px solid #22c55e;
+}
+
+input[type=range] {
+    accent-color: #22c55e;
+}
+.btn-outline-success {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.btn-outline-success:hover {
+    background-color: #22c55e;
+    color: #020617;
+}
+.progress {
+    background-color: #020617;
+    border: 1px solid #22c55e;
+}
+
+.progress-bar {
+    font-weight: bold;
+}
